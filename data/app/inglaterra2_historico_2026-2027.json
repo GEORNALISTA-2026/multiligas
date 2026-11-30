@@ -1,6 +1,6 @@
 {
   "season": "2026/2027",
-  "updated_at": "2026-11-29T15:48:09.112Z",
+  "updated_at": "2026-11-30T19:31:39.280Z",
   "teams": {
     "Wolverhampton Wanderers": {
       "team": "Wolverhampton Wanderers",
@@ -6212,50 +6212,50 @@
         },
         {
           "rodada": 18,
-          "data": "2026-11-29T12:00:00.000Z",
+          "data": "2026-11-29T12:00:00Z",
           "local": "Casa",
           "adversario": "Cardiff City",
           "gols_pro": 3,
           "gols_contra": 0,
           "placar": "3 x 0",
-          "xg": 3.12,
-          "xga": 0.89,
-          "xgd": 2.23,
+          "xg": 3.25,
+          "xga": 1.04,
+          "xgd": 2.21,
           "posse": 50,
           "chutes": 27,
           "chutes_no_gol": 7,
           "escanteios": 11,
           "desarmes": 25,
-          "xg_movel_5": 1.71,
-          "xga_movel_5": 2.44,
+          "xg_movel_5": 1.74,
+          "xga_movel_5": 2.47,
           "xgd_movel_5": -0.73
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 5.2,
+          "variacao": 6.3,
           "temporada": 1.63,
-          "ultimos_5": 1.71
+          "ultimos_5": 1.74
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -51.4,
-          "temporada": 1.61,
-          "ultimos_5": 2.44
+          "variacao": -52.5,
+          "temporada": 1.62,
+          "ultimos_5": 2.47
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -4966.7,
-          "temporada": 0.02,
+          "variacao": -5384.8,
+          "temporada": 0.01,
           "ultimos_5": -0.73
         }
       },
       "resumo": {
         "jogos": 18,
         "xg_medio": 1.63,
-        "xga_medio": 1.61,
-        "xgd_medio": 0.02
+        "xga_medio": 1.62,
+        "xgd_medio": 0.01
       }
     },
     "Sheffield United": {
@@ -8949,49 +8949,49 @@
         },
         {
           "rodada": 18,
-          "data": "2026-11-29T12:00:00.000Z",
+          "data": "2026-11-29T12:00:00Z",
           "local": "Fora",
           "adversario": "Swansea City",
           "gols_pro": 0,
           "gols_contra": 3,
           "placar": "0 x 3",
-          "xg": 0.89,
-          "xga": 3.12,
-          "xgd": -2.23,
+          "xg": 1.04,
+          "xga": 3.25,
+          "xgd": -2.21,
           "posse": 50,
           "chutes": 16,
           "chutes_no_gol": 2,
           "escanteios": 6,
-          "desarmes": 16,
-          "xg_movel_5": 1.7,
-          "xga_movel_5": 2.57,
+          "desarmes": 15,
+          "xg_movel_5": 1.73,
+          "xga_movel_5": 2.6,
           "xgd_movel_5": -0.87
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -8.3,
-          "temporada": 1.85,
-          "ultimos_5": 1.7
+          "variacao": -7.1,
+          "temporada": 1.86,
+          "ultimos_5": 1.73
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -35.2,
-          "temporada": 1.9,
-          "ultimos_5": 2.57
+          "variacao": -36.1,
+          "temporada": 1.91,
+          "ultimos_5": 2.6
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -1648,
+          "variacao": -1679.5,
           "temporada": -0.05,
           "ultimos_5": -0.87
         }
       },
       "resumo": {
         "jogos": 18,
-        "xg_medio": 1.85,
-        "xga_medio": 1.9,
+        "xg_medio": 1.86,
+        "xga_medio": 1.91,
         "xgd_medio": -0.05
       }
     },

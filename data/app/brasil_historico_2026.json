@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updated_at": "2026-11-29T15:36:29.787Z",
+  "updated_at": "2026-11-30T19:17:13.944Z",
   "teams": {
     "Atlético-MG": {
       "team": "Atlético-MG",
@@ -724,33 +724,53 @@
           "xg_movel_5": 1.07,
           "xga_movel_5": 1.84,
           "xgd_movel_5": -0.77
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T22:30:00Z",
+          "local": "Casa",
+          "adversario": "Vasco da Gama",
+          "gols_pro": 0,
+          "gols_contra": 2,
+          "placar": "0 x 2",
+          "xg": 1.42,
+          "xga": 1.07,
+          "xgd": 0.35,
+          "posse": 63,
+          "chutes": 17,
+          "chutes_no_gol": 7,
+          "escanteios": 10,
+          "desarmes": 17,
+          "xg_movel_5": 1.15,
+          "xga_movel_5": 1.5,
+          "xgd_movel_5": -0.35
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -21.3,
+          "variacao": -15.5,
           "temporada": 1.36,
-          "ultimos_5": 1.07
+          "ultimos_5": 1.15
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -37.9,
+          "variacao": -13,
           "temporada": 1.33,
-          "ultimos_5": 1.84
+          "ultimos_5": 1.5
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -2653.3,
-          "temporada": 0.03,
-          "ultimos_5": -0.77
+          "variacao": -995.2,
+          "temporada": 0.04,
+          "ultimos_5": -0.35
         }
       },
       "resumo": {
-        "jogos": 36,
+        "jogos": 37,
         "xg_medio": 1.36,
         "xga_medio": 1.33,
-        "xgd_medio": 0.03
+        "xgd_medio": 0.04
       }
     },
     "Palmeiras": {
@@ -2246,33 +2266,53 @@
           "xg_movel_5": 1.28,
           "xga_movel_5": 1.63,
           "xgd_movel_5": -0.35
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T19:00:00Z",
+          "local": "Casa",
+          "adversario": "Flamengo",
+          "gols_pro": 2,
+          "gols_contra": 2,
+          "placar": "2 x 2",
+          "xg": 1.05,
+          "xga": 2.63,
+          "xgd": -1.58,
+          "posse": 36,
+          "chutes": 16,
+          "chutes_no_gol": 7,
+          "escanteios": 2,
+          "desarmes": 20,
+          "xg_movel_5": 1.23,
+          "xga_movel_5": 1.75,
+          "xgd_movel_5": -0.52
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 16.9,
+          "variacao": 12.1,
           "temporada": 1.1,
-          "ultimos_5": 1.28
+          "ultimos_5": 1.23
         },
         "defesa": {
-          "status": "Estável",
-          "variacao": -0.5,
-          "temporada": 1.63,
-          "ultimos_5": 1.63
+          "status": "Piorando",
+          "variacao": -5.8,
+          "temporada": 1.65,
+          "ultimos_5": 1.75
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 33.5,
-          "temporada": -0.53,
-          "ultimos_5": -0.35
+          "variacao": 6.7,
+          "temporada": -0.56,
+          "ultimos_5": -0.52
         }
       },
       "resumo": {
-        "jogos": 36,
+        "jogos": 37,
         "xg_medio": 1.1,
-        "xga_medio": 1.63,
-        "xgd_medio": -0.53
+        "xga_medio": 1.65,
+        "xgd_medio": -0.56
       }
     },
     "RB Bragantino": {
@@ -2997,33 +3037,53 @@
           "xg_movel_5": 1.38,
           "xga_movel_5": 1.69,
           "xgd_movel_5": -0.32
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T21:30:00Z",
+          "local": "Fora",
+          "adversario": "Internacional",
+          "gols_pro": 0,
+          "gols_contra": 1,
+          "placar": "0 x 1",
+          "xg": 0.5,
+          "xga": 0.7,
+          "xgd": -0.2,
+          "posse": 61,
+          "chutes": 6,
+          "chutes_no_gol": 3,
+          "escanteios": 9,
+          "desarmes": 16,
+          "xg_movel_5": 1.37,
+          "xga_movel_5": 1.07,
+          "xgd_movel_5": 0.3
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -11.2,
-          "temporada": 1.55,
-          "ultimos_5": 1.38
+          "variacao": -10.1,
+          "temporada": 1.52,
+          "ultimos_5": 1.37
         },
         "defesa": {
-          "status": "Piorando",
-          "variacao": -27.6,
-          "temporada": 1.33,
-          "ultimos_5": 1.69
+          "status": "Melhorando",
+          "variacao": 18.4,
+          "temporada": 1.31,
+          "ultimos_5": 1.07
         },
         "equilibrio": {
-          "status": "Piorando",
-          "variacao": -241.5,
-          "temporada": 0.22,
-          "ultimos_5": -0.32
+          "status": "Melhorando",
+          "variacao": 41.6,
+          "temporada": 0.21,
+          "ultimos_5": 0.3
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.55,
-        "xga_medio": 1.33,
-        "xgd_medio": 0.22
+        "jogos": 37,
+        "xg_medio": 1.52,
+        "xga_medio": 1.31,
+        "xgd_medio": 0.21
       }
     },
     "Internacional": {
@@ -3748,32 +3808,52 @@
           "xg_movel_5": 1.88,
           "xga_movel_5": 1.21,
           "xgd_movel_5": 0.67
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T21:30:00Z",
+          "local": "Casa",
+          "adversario": "RB Bragantino",
+          "gols_pro": 1,
+          "gols_contra": 0,
+          "placar": "1 x 0",
+          "xg": 0.7,
+          "xga": 0.5,
+          "xgd": 0.2,
+          "posse": 39,
+          "chutes": 10,
+          "chutes_no_gol": 3,
+          "escanteios": 7,
+          "desarmes": 29,
+          "xg_movel_5": 1.46,
+          "xga_movel_5": 1.16,
+          "xgd_movel_5": 0.3
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Melhorando",
-          "variacao": 24.9,
-          "temporada": 1.5,
-          "ultimos_5": 1.88
+          "status": "Estável",
+          "variacao": -1.4,
+          "temporada": 1.48,
+          "ultimos_5": 1.46
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 7.9,
-          "temporada": 1.32,
-          "ultimos_5": 1.21
+          "variacao": 10,
+          "temporada": 1.29,
+          "ultimos_5": 1.16
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 253.6,
+          "variacao": 58,
           "temporada": 0.19,
-          "ultimos_5": 0.67
+          "ultimos_5": 0.3
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.5,
-        "xga_medio": 1.32,
+        "jogos": 37,
+        "xg_medio": 1.48,
+        "xga_medio": 1.29,
         "xgd_medio": 0.19
       }
     },
@@ -4499,33 +4579,53 @@
           "xg_movel_5": 0.97,
           "xga_movel_5": 1.41,
           "xgd_movel_5": -0.43
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T21:30:00Z",
+          "local": "Fora",
+          "adversario": "Mirassol",
+          "gols_pro": 0,
+          "gols_contra": 3,
+          "placar": "0 x 3",
+          "xg": 0.73,
+          "xga": 1.46,
+          "xgd": -0.73,
+          "posse": 53,
+          "chutes": 13,
+          "chutes_no_gol": 5,
+          "escanteios": 4,
+          "desarmes": 18,
+          "xg_movel_5": 1.02,
+          "xga_movel_5": 1.36,
+          "xgd_movel_5": -0.34
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -28.4,
-          "temporada": 1.36,
-          "ultimos_5": 0.97
+          "variacao": -24.3,
+          "temporada": 1.34,
+          "ultimos_5": 1.02
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -15.5,
-          "temporada": 1.22,
-          "ultimos_5": 1.41
+          "variacao": -10.7,
+          "temporada": 1.23,
+          "ultimos_5": 1.36
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -405.2,
-          "temporada": 0.14,
-          "ultimos_5": -0.43
+          "variacao": -384.9,
+          "temporada": 0.12,
+          "ultimos_5": -0.34
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.36,
-        "xga_medio": 1.22,
-        "xgd_medio": 0.14
+        "jogos": 37,
+        "xg_medio": 1.34,
+        "xga_medio": 1.23,
+        "xgd_medio": 0.12
       }
     },
     "Vitória": {
@@ -5250,33 +5350,53 @@
           "xg_movel_5": 1.33,
           "xga_movel_5": 1.63,
           "xgd_movel_5": -0.3
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T19:00:00Z",
+          "local": "Casa",
+          "adversario": "Santos",
+          "gols_pro": 2,
+          "gols_contra": 3,
+          "placar": "2 x 3",
+          "xg": 2.59,
+          "xga": 1.96,
+          "xgd": 0.63,
+          "posse": 42,
+          "chutes": 18,
+          "chutes_no_gol": 6,
+          "escanteios": 5,
+          "desarmes": 10,
+          "xg_movel_5": 1.5,
+          "xga_movel_5": 1.92,
+          "xgd_movel_5": -0.41
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 22.8,
-          "temporada": 1.08,
-          "ultimos_5": 1.33
+          "variacao": 33.8,
+          "temporada": 1.12,
+          "ultimos_5": 1.5
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -10.2,
-          "temporada": 1.48,
-          "ultimos_5": 1.63
+          "variacao": -28.8,
+          "temporada": 1.49,
+          "ultimos_5": 1.92
         },
         "equilibrio": {
-          "status": "Melhorando",
-          "variacao": 24.2,
-          "temporada": -0.39,
-          "ultimos_5": -0.3
+          "status": "Piorando",
+          "variacao": -13.2,
+          "temporada": -0.37,
+          "ultimos_5": -0.41
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.08,
-        "xga_medio": 1.48,
-        "xgd_medio": -0.39
+        "jogos": 37,
+        "xg_medio": 1.12,
+        "xga_medio": 1.49,
+        "xgd_medio": -0.37
       }
     },
     "Remo": {
@@ -7543,32 +7663,52 @@
           "xg_movel_5": 1.5,
           "xga_movel_5": 1.64,
           "xgd_movel_5": -0.14
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T21:30:00Z",
+          "local": "Fora",
+          "adversario": "Corinthians",
+          "gols_pro": 1,
+          "gols_contra": 3,
+          "placar": "1 x 3",
+          "xg": 0.21,
+          "xga": 0.75,
+          "xgd": -0.54,
+          "posse": 31,
+          "chutes": 4,
+          "chutes_no_gol": 2,
+          "escanteios": 2,
+          "desarmes": 19,
+          "xg_movel_5": 1.13,
+          "xga_movel_5": 1.53,
+          "xgd_movel_5": -0.39
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Melhorando",
-          "variacao": 33.7,
-          "temporada": 1.12,
-          "ultimos_5": 1.5
+          "status": "Estável",
+          "variacao": 3.1,
+          "temporada": 1.1,
+          "ultimos_5": 1.13
         },
         "defesa": {
-          "status": "Estável",
-          "variacao": 0.7,
-          "temporada": 1.65,
-          "ultimos_5": 1.64
+          "status": "Melhorando",
+          "variacao": 6.2,
+          "temporada": 1.63,
+          "ultimos_5": 1.53
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 73.9,
+          "variacao": 25.5,
           "temporada": -0.53,
-          "ultimos_5": -0.14
+          "ultimos_5": -0.39
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.12,
-        "xga_medio": 1.65,
+        "jogos": 37,
+        "xg_medio": 1.1,
+        "xga_medio": 1.63,
         "xgd_medio": -0.53
       }
     },
@@ -9065,33 +9205,53 @@
           "xg_movel_5": 1.76,
           "xga_movel_5": 1.55,
           "xgd_movel_5": 0.21
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T19:00:00Z",
+          "local": "Fora",
+          "adversario": "Vitória",
+          "gols_pro": 3,
+          "gols_contra": 2,
+          "placar": "3 x 2",
+          "xg": 1.96,
+          "xga": 2.59,
+          "xgd": -0.63,
+          "posse": 58,
+          "chutes": 12,
+          "chutes_no_gol": 5,
+          "escanteios": 6,
+          "desarmes": 16,
+          "xg_movel_5": 1.64,
+          "xga_movel_5": 1.72,
+          "xgd_movel_5": -0.07
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 20.2,
-          "temporada": 1.47,
-          "ultimos_5": 1.76
+          "variacao": 11,
+          "temporada": 1.48,
+          "ultimos_5": 1.64
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -15.3,
-          "temporada": 1.35,
-          "ultimos_5": 1.55
+          "variacao": -24.4,
+          "temporada": 1.38,
+          "ultimos_5": 1.72
         },
         "equilibrio": {
-          "status": "Melhorando",
-          "variacao": 75,
-          "temporada": 0.12,
-          "ultimos_5": 0.21
+          "status": "Piorando",
+          "variacao": -174.2,
+          "temporada": 0.1,
+          "ultimos_5": -0.07
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.47,
-        "xga_medio": 1.35,
-        "xgd_medio": 0.12
+        "jogos": 37,
+        "xg_medio": 1.48,
+        "xga_medio": 1.38,
+        "xgd_medio": 0.1
       }
     },
     "Corinthians": {
@@ -9816,33 +9976,53 @@
           "xg_movel_5": 1.52,
           "xga_movel_5": 1.13,
           "xgd_movel_5": 0.39
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T21:30:00Z",
+          "local": "Casa",
+          "adversario": "Grêmio",
+          "gols_pro": 3,
+          "gols_contra": 1,
+          "placar": "3 x 1",
+          "xg": 0.75,
+          "xga": 0.21,
+          "xgd": 0.54,
+          "posse": 69,
+          "chutes": 9,
+          "chutes_no_gol": 4,
+          "escanteios": 4,
+          "desarmes": 10,
+          "xg_movel_5": 1.49,
+          "xga_movel_5": 0.77,
+          "xgd_movel_5": 0.72
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 35.2,
-          "temporada": 1.12,
-          "ultimos_5": 1.52
+          "variacao": 33.9,
+          "temporada": 1.11,
+          "ultimos_5": 1.49
         },
         "defesa": {
-          "status": "Estável",
-          "variacao": 1.8,
-          "temporada": 1.15,
-          "ultimos_5": 1.13
+          "status": "Melhorando",
+          "variacao": 32.1,
+          "temporada": 1.13,
+          "ultimos_5": 0.77
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 1363.3,
-          "temporada": -0.03,
-          "ultimos_5": 0.39
+          "variacao": 4883.6,
+          "temporada": -0.02,
+          "ultimos_5": 0.72
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.12,
-        "xga_medio": 1.15,
-        "xgd_medio": -0.03
+        "jogos": 37,
+        "xg_medio": 1.11,
+        "xga_medio": 1.13,
+        "xgd_medio": -0.02
       }
     },
     "Bahia": {
@@ -10570,50 +10750,50 @@
         },
         {
           "rodada": 37,
-          "data": "2026-11-29T00:00:00.000Z",
+          "data": "2026-11-29T00:00:00Z",
           "local": "Fora",
           "adversario": "Botafogo",
           "gols_pro": 2,
           "gols_contra": 1,
           "placar": "2 x 1",
-          "xg": 0.83,
-          "xga": 3.53,
-          "xgd": -2.7,
+          "xg": 0.85,
+          "xga": 3.06,
+          "xgd": -2.21,
           "posse": 54,
           "chutes": 12,
           "chutes_no_gol": 4,
           "escanteios": 3,
-          "desarmes": 22,
+          "desarmes": 24,
           "xg_movel_5": 1.27,
-          "xga_movel_5": 2.3,
-          "xgd_movel_5": -1.03
+          "xga_movel_5": 2.21,
+          "xgd_movel_5": -0.94
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -17,
+          "variacao": -16.8,
           "temporada": 1.53,
           "ultimos_5": 1.27
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -48.2,
-          "temporada": 1.55,
-          "ultimos_5": 2.3
+          "variacao": -43.3,
+          "temporada": 1.54,
+          "ultimos_5": 2.21
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -3885.2,
-          "temporada": -0.03,
-          "ultimos_5": -1.03
+          "variacao": -7268.5,
+          "temporada": -0.01,
+          "ultimos_5": -0.94
         }
       },
       "resumo": {
         "jogos": 37,
         "xg_medio": 1.53,
-        "xga_medio": 1.55,
-        "xgd_medio": -0.03
+        "xga_medio": 1.54,
+        "xgd_medio": -0.01
       }
     },
     "São Paulo": {
@@ -12109,33 +12289,53 @@
           "xg_movel_5": 1.97,
           "xga_movel_5": 0.66,
           "xgd_movel_5": 1.31
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T19:00:00Z",
+          "local": "Fora",
+          "adversario": "Coritiba",
+          "gols_pro": 2,
+          "gols_contra": 2,
+          "placar": "2 x 2",
+          "xg": 2.63,
+          "xga": 1.05,
+          "xgd": 1.58,
+          "posse": 64,
+          "chutes": 20,
+          "chutes_no_gol": 7,
+          "escanteios": 5,
+          "desarmes": 11,
+          "xg_movel_5": 1.94,
+          "xga_movel_5": 0.67,
+          "xgd_movel_5": 1.27
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 9.9,
-          "temporada": 1.79,
-          "ultimos_5": 1.97
+          "variacao": 7,
+          "temporada": 1.81,
+          "ultimos_5": 1.94
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 29.3,
+          "variacao": 28.9,
           "temporada": 0.94,
-          "ultimos_5": 0.66
+          "ultimos_5": 0.67
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 52.7,
-          "temporada": 0.86,
-          "ultimos_5": 1.31
+          "variacao": 45.4,
+          "temporada": 0.87,
+          "ultimos_5": 1.27
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.79,
+        "jogos": 37,
+        "xg_medio": 1.81,
         "xga_medio": 0.94,
-        "xgd_medio": 0.86
+        "xgd_medio": 0.87
       }
     },
     "Mirassol": {
@@ -12860,33 +13060,53 @@
           "xg_movel_5": 1.03,
           "xga_movel_5": 1.61,
           "xgd_movel_5": -0.58
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T21:30:00Z",
+          "local": "Casa",
+          "adversario": "Athletico Paranaense",
+          "gols_pro": 3,
+          "gols_contra": 0,
+          "placar": "3 x 0",
+          "xg": 1.46,
+          "xga": 0.73,
+          "xgd": 0.73,
+          "posse": 47,
+          "chutes": 10,
+          "chutes_no_gol": 5,
+          "escanteios": 3,
+          "desarmes": 9,
+          "xg_movel_5": 1.02,
+          "xga_movel_5": 1.39,
+          "xgd_movel_5": -0.37
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -19.3,
+          "variacao": -20.2,
           "temporada": 1.28,
-          "ultimos_5": 1.03
+          "ultimos_5": 1.02
         },
         "defesa": {
-          "status": "Piorando",
-          "variacao": -12.2,
-          "temporada": 1.44,
-          "ultimos_5": 1.61
+          "status": "Estável",
+          "variacao": 1.7,
+          "temporada": 1.42,
+          "ultimos_5": 1.39
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -262.5,
-          "temporada": -0.16,
-          "ultimos_5": -0.58
+          "variacao": -172.2,
+          "temporada": -0.14,
+          "ultimos_5": -0.37
         }
       },
       "resumo": {
-        "jogos": 36,
+        "jogos": 37,
         "xg_medio": 1.28,
-        "xga_medio": 1.44,
-        "xgd_medio": -0.16
+        "xga_medio": 1.42,
+        "xgd_medio": -0.14
       }
     },
     "Vasco da Gama": {
@@ -13611,33 +13831,53 @@
           "xg_movel_5": 1.23,
           "xga_movel_5": 1.25,
           "xgd_movel_5": -0.02
+        },
+        {
+          "rodada": 37,
+          "data": "2026-11-29T22:30:00Z",
+          "local": "Fora",
+          "adversario": "Atlético-MG",
+          "gols_pro": 2,
+          "gols_contra": 0,
+          "placar": "2 x 0",
+          "xg": 1.07,
+          "xga": 1.42,
+          "xgd": -0.35,
+          "posse": 37,
+          "chutes": 7,
+          "chutes_no_gol": 2,
+          "escanteios": 4,
+          "desarmes": 23,
+          "xg_movel_5": 1.03,
+          "xga_movel_5": 1.35,
+          "xgd_movel_5": -0.32
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -22.1,
-          "temporada": 1.58,
-          "ultimos_5": 1.23
+          "variacao": -33.8,
+          "temporada": 1.56,
+          "ultimos_5": 1.03
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -12.3,
-          "temporada": 1.11,
-          "ultimos_5": 1.25
+          "variacao": -21,
+          "temporada": 1.12,
+          "ultimos_5": 1.35
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -104.3,
-          "temporada": 0.46,
-          "ultimos_5": -0.02
+          "variacao": -172.3,
+          "temporada": 0.44,
+          "ultimos_5": -0.32
         }
       },
       "resumo": {
-        "jogos": 36,
-        "xg_medio": 1.58,
-        "xga_medio": 1.11,
-        "xgd_medio": 0.46
+        "jogos": 37,
+        "xg_medio": 1.56,
+        "xga_medio": 1.12,
+        "xgd_medio": 0.44
       }
     },
     "Botafogo": {
@@ -14365,50 +14605,50 @@
         },
         {
           "rodada": 37,
-          "data": "2026-11-29T00:00:00.000Z",
+          "data": "2026-11-29T00:00:00Z",
           "local": "Casa",
           "adversario": "Bahia",
           "gols_pro": 1,
           "gols_contra": 2,
           "placar": "1 x 2",
-          "xg": 3.53,
-          "xga": 0.83,
-          "xgd": 2.7,
+          "xg": 3.06,
+          "xga": 0.85,
+          "xgd": 2.21,
           "posse": 46,
           "chutes": 22,
           "chutes_no_gol": 6,
           "escanteios": 7,
-          "desarmes": 16,
-          "xg_movel_5": 1.61,
-          "xga_movel_5": 0.91,
-          "xgd_movel_5": 0.7
+          "desarmes": 15,
+          "xg_movel_5": 1.52,
+          "xga_movel_5": 0.92,
+          "xgd_movel_5": 0.6
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 23.1,
-          "temporada": 1.31,
-          "ultimos_5": 1.61
+          "variacao": 17,
+          "temporada": 1.3,
+          "ultimos_5": 1.52
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 35.1,
+          "variacao": 34.8,
           "temporada": 1.41,
-          "ultimos_5": 0.91
+          "ultimos_5": 0.92
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 815.4,
-          "temporada": -0.1,
-          "ultimos_5": 0.7
+          "variacao": 641.5,
+          "temporada": -0.11,
+          "ultimos_5": 0.6
         }
       },
       "resumo": {
         "jogos": 37,
-        "xg_medio": 1.31,
+        "xg_medio": 1.3,
         "xga_medio": 1.41,
-        "xgd_medio": -0.1
+        "xgd_medio": -0.11
       }
     },
     "Cruzeiro": {

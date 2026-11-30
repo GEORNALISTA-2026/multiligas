@@ -1,6 +1,6 @@
 {
   "season": "2026/2027",
-  "updated_at": "2026-11-29T15:46:44.415Z",
+  "updated_at": "2026-11-30T19:29:36.221Z",
   "teams": {
     "Arsenal": {
       "team": "Arsenal",
@@ -224,33 +224,53 @@
           "xg_movel_5": 1.37,
           "xga_movel_5": 0.93,
           "xgd_movel_5": 0.44
+        },
+        {
+          "rodada": 12,
+          "data": "2026-11-29T16:30:00Z",
+          "local": "Casa",
+          "adversario": "Manchester City",
+          "gols_pro": 2,
+          "gols_contra": 2,
+          "placar": "2 x 2",
+          "xg": 1.95,
+          "xga": 1.04,
+          "xgd": 0.91,
+          "posse": 56,
+          "chutes": 13,
+          "chutes_no_gol": 5,
+          "escanteios": 6,
+          "desarmes": 16,
+          "xg_movel_5": 1.53,
+          "xga_movel_5": 0.96,
+          "xgd_movel_5": 0.57
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -14.8,
-          "temporada": 1.6,
-          "ultimos_5": 1.37
+          "variacao": -6.4,
+          "temporada": 1.63,
+          "ultimos_5": 1.53
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -10,
-          "temporada": 0.85,
-          "ultimos_5": 0.93
+          "variacao": -11.2,
+          "temporada": 0.86,
+          "ultimos_5": 0.96
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -42.5,
-          "temporada": 0.76,
-          "ultimos_5": 0.44
+          "variacao": -26.1,
+          "temporada": 0.77,
+          "ultimos_5": 0.57
         }
       },
       "resumo": {
-        "jogos": 11,
-        "xg_medio": 1.6,
-        "xga_medio": 0.85,
-        "xgd_medio": 0.76
+        "jogos": 12,
+        "xg_medio": 1.63,
+        "xga_medio": 0.86,
+        "xgd_medio": 0.77
       }
     },
     "Coventry City": {
@@ -749,50 +769,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Fora",
           "adversario": "Crystal Palace",
           "gols_pro": 3,
-          "gols_contra": 0,
-          "placar": "3 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 0.91,
-          "xga_movel_5": 1.26,
-          "xgd_movel_5": -0.35
+          "gols_contra": 2,
+          "placar": "3 x 2",
+          "xg": 1.28,
+          "xga": 1.14,
+          "xgd": 0.14,
+          "posse": 33,
+          "chutes": 11,
+          "chutes_no_gol": 5,
+          "escanteios": 5,
+          "desarmes": 12,
+          "xg_movel_5": 1.16,
+          "xga_movel_5": 1.49,
+          "xgd_movel_5": -0.32
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Estável",
-          "variacao": -3.6,
-          "temporada": 0.94,
-          "ultimos_5": 0.91
+          "status": "Melhorando",
+          "variacao": 11,
+          "temporada": 1.05,
+          "ultimos_5": 1.16
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 9.9,
-          "temporada": 1.4,
-          "ultimos_5": 1.26
+          "status": "Estável",
+          "variacao": 0.3,
+          "temporada": 1.49,
+          "ultimos_5": 1.49
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 22.9,
-          "temporada": -0.45,
-          "ultimos_5": -0.35
+          "variacao": 27.2,
+          "temporada": -0.44,
+          "ultimos_5": -0.32
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 0.94,
-        "xga_medio": 1.4,
-        "xgd_medio": -0.45
+        "xg_medio": 1.05,
+        "xga_medio": 1.49,
+        "xgd_medio": -0.44
       }
     },
     "Manchester United": {
@@ -1291,23 +1311,23 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T12:00:00.000Z",
+          "data": "2026-11-29T12:00:00Z",
           "local": "Casa",
           "adversario": "Liverpool",
           "gols_pro": 1,
           "gols_contra": 1,
           "placar": "1 x 1",
           "xg": 0.71,
-          "xga": 1.49,
-          "xgd": -0.78,
+          "xga": 1.59,
+          "xgd": -0.88,
           "posse": 36,
           "chutes": 14,
           "chutes_no_gol": 4,
           "escanteios": 5,
           "desarmes": 23,
           "xg_movel_5": 1.07,
-          "xga_movel_5": 1.7,
-          "xgd_movel_5": -0.64
+          "xga_movel_5": 1.72,
+          "xgd_movel_5": -0.66
         }
       ],
       "tendencia": {
@@ -1319,22 +1339,22 @@
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -12,
-          "temporada": 1.52,
-          "ultimos_5": 1.7
+          "variacao": -12.7,
+          "temporada": 1.53,
+          "ultimos_5": 1.72
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -118.7,
-          "temporada": -0.29,
-          "ultimos_5": -0.64
+          "variacao": -119.3,
+          "temporada": -0.3,
+          "ultimos_5": -0.66
         }
       },
       "resumo": {
         "jogos": 12,
         "xg_medio": 1.23,
-        "xga_medio": 1.52,
-        "xgd_medio": -0.29
+        "xga_medio": 1.53,
+        "xgd_medio": -0.3
       }
     },
     "Crystal Palace": {
@@ -1562,50 +1582,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Casa",
           "adversario": "Hull City",
-          "gols_pro": 0,
+          "gols_pro": 2,
           "gols_contra": 3,
-          "placar": "0 x 3",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.21,
-          "xga_movel_5": 1.83,
-          "xgd_movel_5": -0.61
+          "placar": "2 x 3",
+          "xg": 1.14,
+          "xga": 1.28,
+          "xgd": -0.14,
+          "posse": 67,
+          "chutes": 9,
+          "chutes_no_gol": 4,
+          "escanteios": 5,
+          "desarmes": 21,
+          "xg_movel_5": 1.44,
+          "xga_movel_5": 2.08,
+          "xgd_movel_5": -0.64
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Piorando",
-          "variacao": -6.2,
-          "temporada": 1.29,
-          "ultimos_5": 1.21
+          "status": "Estável",
+          "variacao": 3.8,
+          "temporada": 1.39,
+          "ultimos_5": 1.44
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 8.4,
-          "temporada": 1.99,
-          "ultimos_5": 1.83
+          "status": "Estável",
+          "variacao": 0.9,
+          "temporada": 2.1,
+          "ultimos_5": 2.08
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 12.5,
-          "temporada": -0.7,
-          "ultimos_5": -0.61
+          "variacao": 10,
+          "temporada": -0.71,
+          "ultimos_5": -0.64
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 1.29,
-        "xga_medio": 1.99,
-        "xgd_medio": -0.7
+        "xg_medio": 1.39,
+        "xga_medio": 2.1,
+        "xgd_medio": -0.71
       }
     },
     "Ipswich Town": {
@@ -2104,50 +2124,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Casa",
           "adversario": "Tottenham Hotspur",
           "gols_pro": 0,
           "gols_contra": 2,
           "placar": "0 x 2",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.06,
-          "xga_movel_5": 0.63,
-          "xgd_movel_5": 0.43
+          "xg": 0.71,
+          "xga": 1.4,
+          "xgd": -0.69,
+          "posse": 24,
+          "chutes": 7,
+          "chutes_no_gol": 1,
+          "escanteios": 1,
+          "desarmes": 17,
+          "xg_movel_5": 1.2,
+          "xga_movel_5": 0.91,
+          "xgd_movel_5": 0.29
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -19.9,
-          "temporada": 1.32,
-          "ultimos_5": 1.06
+          "variacao": -13.1,
+          "temporada": 1.38,
+          "ultimos_5": 1.2
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 56.8,
-          "temporada": 1.45,
-          "ultimos_5": 0.63
+          "variacao": 42.2,
+          "temporada": 1.57,
+          "ultimos_5": 0.91
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 419,
-          "temporada": -0.13,
-          "ultimos_5": 0.43
+          "variacao": 251.3,
+          "temporada": -0.19,
+          "ultimos_5": 0.29
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 1.32,
-        "xga_medio": 1.45,
-        "xgd_medio": -0.13
+        "xg_medio": 1.38,
+        "xga_medio": 1.57,
+        "xgd_medio": -0.19
       }
     },
     "Nottingham Forest": {
@@ -3188,50 +3208,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Fora",
           "adversario": "Sunderland",
           "gols_pro": 2,
           "gols_contra": 0,
           "placar": "2 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.52,
-          "xga_movel_5": 0.61,
-          "xgd_movel_5": 0.91
+          "xg": 1.4,
+          "xga": 0.71,
+          "xgd": 0.69,
+          "posse": 76,
+          "chutes": 10,
+          "chutes_no_gol": 4,
+          "escanteios": 5,
+          "desarmes": 11,
+          "xg_movel_5": 1.8,
+          "xga_movel_5": 0.75,
+          "xgd_movel_5": 1.05
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 20.8,
-          "temporada": 1.26,
-          "ultimos_5": 1.52
+          "variacao": 30.9,
+          "temporada": 1.37,
+          "ultimos_5": 1.8
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 41.6,
-          "temporada": 1.04,
-          "ultimos_5": 0.61
+          "variacao": 31.8,
+          "temporada": 1.1,
+          "ultimos_5": 0.75
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 324,
-          "temporada": 0.21,
-          "ultimos_5": 0.91
+          "variacao": 285,
+          "temporada": 0.27,
+          "ultimos_5": 1.05
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 1.26,
-        "xga_medio": 1.04,
-        "xgd_medio": 0.21
+        "xg_medio": 1.37,
+        "xga_medio": 1.1,
+        "xgd_medio": 0.27
       }
     },
     "Brighton & Hove Albion": {
@@ -3459,50 +3479,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Casa",
           "adversario": "Newcastle United",
           "gols_pro": 0,
           "gols_contra": 1,
           "placar": "0 x 1",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.33,
-          "xga_movel_5": 1.05,
-          "xgd_movel_5": 0.28
+          "xg": 1.73,
+          "xga": 1,
+          "xgd": 0.73,
+          "posse": 65,
+          "chutes": 26,
+          "chutes_no_gol": 8,
+          "escanteios": 3,
+          "desarmes": 17,
+          "xg_movel_5": 1.68,
+          "xga_movel_5": 1.25,
+          "xgd_movel_5": 0.43
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -25.9,
-          "temporada": 1.8,
-          "ultimos_5": 1.33
+          "variacao": -13.5,
+          "temporada": 1.94,
+          "ultimos_5": 1.68
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 18.1,
-          "temporada": 1.29,
-          "ultimos_5": 1.05
+          "variacao": 8.5,
+          "temporada": 1.37,
+          "ultimos_5": 1.25
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -45.3,
-          "temporada": 0.51,
-          "ultimos_5": 0.28
+          "variacao": -25.6,
+          "temporada": 0.57,
+          "ultimos_5": 0.43
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 1.8,
-        "xga_medio": 1.29,
-        "xgd_medio": 0.51
+        "xg_medio": 1.94,
+        "xga_medio": 1.37,
+        "xgd_medio": 0.57
       }
     },
     "Aston Villa": {
@@ -3998,33 +4018,53 @@
           "xg_movel_5": 2.04,
           "xga_movel_5": 1.05,
           "xgd_movel_5": 0.98
+        },
+        {
+          "rodada": 12,
+          "data": "2026-11-29T16:30:00Z",
+          "local": "Fora",
+          "adversario": "Arsenal",
+          "gols_pro": 2,
+          "gols_contra": 2,
+          "placar": "2 x 2",
+          "xg": 1.04,
+          "xga": 1.95,
+          "xgd": -0.91,
+          "posse": 44,
+          "chutes": 15,
+          "chutes_no_gol": 5,
+          "escanteios": 3,
+          "desarmes": 13,
+          "xg_movel_5": 1.57,
+          "xga_movel_5": 1.07,
+          "xgd_movel_5": 0.5
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Estável",
-          "variacao": 2,
-          "temporada": 2,
-          "ultimos_5": 2.04
+          "status": "Piorando",
+          "variacao": -17.9,
+          "temporada": 1.92,
+          "ultimos_5": 1.57
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 13.9,
-          "temporada": 1.22,
-          "ultimos_5": 1.05
+          "variacao": 16.5,
+          "temporada": 1.28,
+          "ultimos_5": 1.07
         },
         "equilibrio": {
-          "status": "Melhorando",
-          "variacao": 27.1,
-          "temporada": 0.77,
-          "ultimos_5": 0.98
+          "status": "Piorando",
+          "variacao": -20.6,
+          "temporada": 0.63,
+          "ultimos_5": 0.5
         }
       },
       "resumo": {
-        "jogos": 11,
-        "xg_medio": 2,
-        "xga_medio": 1.22,
-        "xgd_medio": 0.77
+        "jogos": 12,
+        "xg_medio": 1.92,
+        "xga_medio": 1.28,
+        "xgd_medio": 0.63
       }
     },
     "AFC Bournemouth": {
@@ -4252,50 +4292,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Fora",
           "adversario": "Fulham",
           "gols_pro": 2,
           "gols_contra": 1,
           "placar": "2 x 1",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.71,
-          "xga_movel_5": 1.03,
-          "xgd_movel_5": 0.69
+          "xg": 1.85,
+          "xga": 1.6,
+          "xgd": 0.25,
+          "posse": 48,
+          "chutes": 11,
+          "chutes_no_gol": 6,
+          "escanteios": 2,
+          "desarmes": 16,
+          "xg_movel_5": 2.08,
+          "xga_movel_5": 1.35,
+          "xgd_movel_5": 0.74
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Estável",
-          "variacao": -1.7,
-          "temporada": 1.74,
-          "ultimos_5": 1.71
+          "status": "Melhorando",
+          "variacao": 9.9,
+          "temporada": 1.9,
+          "ultimos_5": 2.08
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 7.1,
-          "temporada": 1.1,
-          "ultimos_5": 1.03
+          "status": "Piorando",
+          "variacao": -8.8,
+          "temporada": 1.24,
+          "ultimos_5": 1.35
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 7.7,
-          "temporada": 0.64,
-          "ultimos_5": 0.69
+          "variacao": 11.9,
+          "temporada": 0.66,
+          "ultimos_5": 0.74
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 1.74,
-        "xga_medio": 1.1,
-        "xgd_medio": 0.64
+        "xg_medio": 1.9,
+        "xga_medio": 1.24,
+        "xgd_medio": 0.66
       }
     },
     "Newcastle United": {
@@ -4523,50 +4563,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Fora",
           "adversario": "Brighton & Hove Albion",
           "gols_pro": 1,
           "gols_contra": 0,
           "placar": "1 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.02,
-          "xga_movel_5": 1.22,
-          "xgd_movel_5": -0.21
+          "xg": 1,
+          "xga": 1.73,
+          "xgd": -0.73,
+          "posse": 35,
+          "chutes": 6,
+          "chutes_no_gol": 2,
+          "escanteios": 5,
+          "desarmes": 20,
+          "xg_movel_5": 1.22,
+          "xga_movel_5": 1.57,
+          "xgd_movel_5": -0.35
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Piorando",
-          "variacao": -7.8,
-          "temporada": 1.1,
-          "ultimos_5": 1.02
+          "status": "Estável",
+          "variacao": 2.6,
+          "temporada": 1.19,
+          "ultimos_5": 1.22
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 19.3,
-          "temporada": 1.52,
-          "ultimos_5": 1.22
+          "variacao": 5.5,
+          "temporada": 1.66,
+          "ultimos_5": 1.57
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 50.2,
-          "temporada": -0.41,
-          "ultimos_5": -0.21
+          "variacao": 25.8,
+          "temporada": -0.47,
+          "ultimos_5": -0.35
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 1.1,
-        "xga_medio": 1.52,
-        "xgd_medio": -0.41
+        "xg_medio": 1.19,
+        "xga_medio": 1.66,
+        "xgd_medio": -0.47
       }
     },
     "Liverpool": {
@@ -4794,31 +4834,31 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T12:00:00.000Z",
+          "data": "2026-11-29T12:00:00Z",
           "local": "Fora",
           "adversario": "Everton",
           "gols_pro": 1,
           "gols_contra": 1,
           "placar": "1 x 1",
-          "xg": 1.49,
+          "xg": 1.59,
           "xga": 0.71,
-          "xgd": 0.78,
+          "xgd": 0.88,
           "posse": 64,
           "chutes": 21,
           "chutes_no_gol": 3,
           "escanteios": 9,
           "desarmes": 16,
-          "xg_movel_5": 2.15,
+          "xg_movel_5": 2.17,
           "xga_movel_5": 1.25,
-          "xgd_movel_5": 0.9
+          "xgd_movel_5": 0.92
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 18.9,
+          "variacao": 19.5,
           "temporada": 1.81,
-          "ultimos_5": 2.15
+          "ultimos_5": 2.17
         },
         "defesa": {
           "status": "Estável",
@@ -4828,16 +4868,16 @@
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 50.8,
-          "temporada": 0.59,
-          "ultimos_5": 0.9
+          "variacao": 52,
+          "temporada": 0.6,
+          "ultimos_5": 0.92
         }
       },
       "resumo": {
         "jogos": 12,
         "xg_medio": 1.81,
         "xga_medio": 1.21,
-        "xgd_medio": 0.59
+        "xgd_medio": 0.6
       }
     },
     "Fulham": {
@@ -5065,50 +5105,50 @@
         },
         {
           "rodada": 12,
-          "data": "2026-11-29T14:05:00.000Z",
+          "data": "2026-11-29T14:05:00Z",
           "local": "Casa",
           "adversario": "AFC Bournemouth",
           "gols_pro": 1,
           "gols_contra": 2,
           "placar": "1 x 2",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 0.85,
-          "xga_movel_5": 1.07,
-          "xgd_movel_5": -0.22
+          "xg": 1.6,
+          "xga": 1.85,
+          "xgd": -0.25,
+          "posse": 52,
+          "chutes": 8,
+          "chutes_no_gol": 3,
+          "escanteios": 3,
+          "desarmes": 10,
+          "xg_movel_5": 1.17,
+          "xga_movel_5": 1.44,
+          "xgd_movel_5": -0.27
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -33,
-          "temporada": 1.26,
-          "ultimos_5": 0.85
+          "variacao": -16.5,
+          "temporada": 1.4,
+          "ultimos_5": 1.17
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 18.6,
-          "temporada": 1.31,
-          "ultimos_5": 1.07
+          "status": "Estável",
+          "variacao": 1.9,
+          "temporada": 1.47,
+          "ultimos_5": 1.44
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -340.7,
-          "temporada": -0.05,
-          "ultimos_5": -0.22
+          "variacao": -282.3,
+          "temporada": -0.07,
+          "ultimos_5": -0.27
         }
       },
       "resumo": {
         "jogos": 12,
-        "xg_medio": 1.26,
-        "xga_medio": 1.31,
-        "xgd_medio": -0.05
+        "xg_medio": 1.4,
+        "xga_medio": 1.47,
+        "xgd_medio": -0.07
       }
     },
     "Chelsea": {

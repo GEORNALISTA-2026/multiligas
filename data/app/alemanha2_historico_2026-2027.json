@@ -1,6 +1,6 @@
 {
   "season": "2026/2027",
-  "updated_at": "2026-11-29T15:40:39.830Z",
+  "updated_at": "2026-11-30T19:22:05.002Z",
   "teams": {
     "Bochum": {
       "team": "Bochum",
@@ -253,14 +253,14 @@
           "gols_pro": 2,
           "gols_contra": 0,
           "placar": "2 x 0",
-          "xg": 1.94,
+          "xg": 1.95,
           "xga": 0.93,
-          "xgd": 1.01,
+          "xgd": 1.02,
           "posse": 47,
           "chutes": 18,
           "chutes_no_gol": 8,
           "escanteios": 10,
-          "desarmes": 12,
+          "desarmes": 11,
           "xg_movel_5": 1.81,
           "xga_movel_5": 1.39,
           "xgd_movel_5": 0.42
@@ -269,7 +269,7 @@
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 21.3,
+          "variacao": 21.4,
           "temporada": 1.49,
           "ultimos_5": 1.81
         },
@@ -281,7 +281,7 @@
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 523.4,
+          "variacao": 519.3,
           "temporada": 0.07,
           "ultimos_5": 0.42
         }
@@ -544,44 +544,44 @@
           "gols_pro": 4,
           "gols_contra": 0,
           "placar": "4 x 0",
-          "xg": 3.63,
-          "xga": 0.53,
-          "xgd": 3.1,
+          "xg": 3.77,
+          "xga": 0.47,
+          "xgd": 3.3,
           "posse": 68,
           "chutes": 33,
           "chutes_no_gol": 10,
           "escanteios": 6,
           "desarmes": 26,
-          "xg_movel_5": 2.69,
-          "xga_movel_5": 0.88,
-          "xgd_movel_5": 1.81
+          "xg_movel_5": 2.72,
+          "xga_movel_5": 0.87,
+          "xgd_movel_5": 1.85
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 11.5,
-          "temporada": 2.41,
-          "ultimos_5": 2.69
+          "variacao": 12.1,
+          "temporada": 2.43,
+          "ultimos_5": 2.72
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 23.4,
+          "variacao": 24.1,
           "temporada": 1.15,
-          "ultimos_5": 0.88
+          "ultimos_5": 0.87
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 43.2,
-          "temporada": 1.26,
-          "ultimos_5": 1.81
+          "variacao": 44.6,
+          "temporada": 1.28,
+          "ultimos_5": 1.85
         }
       },
       "resumo": {
         "jogos": 13,
-        "xg_medio": 2.41,
+        "xg_medio": 2.43,
         "xga_medio": 1.15,
-        "xgd_medio": 1.26
+        "xgd_medio": 1.28
       }
     },
     "Darmstadt": {
@@ -836,8 +836,8 @@
           "gols_contra": 2,
           "placar": "0 x 2",
           "xg": 0.93,
-          "xga": 1.94,
-          "xgd": -1.01,
+          "xga": 1.95,
+          "xgd": -1.02,
           "posse": 53,
           "chutes": 10,
           "chutes_no_gol": 1,
@@ -845,7 +845,7 @@
           "desarmes": 15,
           "xg_movel_5": 1.15,
           "xga_movel_5": 1.54,
-          "xgd_movel_5": -0.38
+          "xgd_movel_5": -0.39
         }
       ],
       "tendencia": {
@@ -857,15 +857,15 @@
         },
         "defesa": {
           "status": "Estável",
-          "variacao": 4.7,
+          "variacao": 4.6,
           "temporada": 1.61,
           "ultimos_5": 1.54
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 26.9,
+          "variacao": 26.6,
           "temporada": -0.53,
-          "ultimos_5": -0.38
+          "ultimos_5": -0.39
         }
       },
       "resumo": {
@@ -1999,44 +1999,44 @@
           "gols_pro": 0,
           "gols_contra": 4,
           "placar": "0 x 4",
-          "xg": 0.53,
-          "xga": 3.63,
-          "xgd": -3.1,
+          "xg": 0.47,
+          "xga": 3.77,
+          "xgd": -3.3,
           "posse": 32,
           "chutes": 8,
           "chutes_no_gol": 0,
           "escanteios": 2,
           "desarmes": 23,
-          "xg_movel_5": 1.17,
-          "xga_movel_5": 2.3,
-          "xgd_movel_5": -1.13
+          "xg_movel_5": 1.16,
+          "xga_movel_5": 2.33,
+          "xgd_movel_5": -1.17
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -7.4,
-          "temporada": 1.27,
-          "ultimos_5": 1.17
+          "variacao": -8,
+          "temporada": 1.26,
+          "ultimos_5": 1.16
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -24.1,
-          "temporada": 1.85,
-          "ultimos_5": 2.3
+          "variacao": -24.9,
+          "temporada": 1.86,
+          "ultimos_5": 2.33
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -92.1,
-          "temporada": -0.59,
-          "ultimos_5": -1.13
+          "variacao": -93.8,
+          "temporada": -0.6,
+          "ultimos_5": -1.17
         }
       },
       "resumo": {
         "jogos": 13,
-        "xg_medio": 1.27,
-        "xga_medio": 1.85,
-        "xgd_medio": -0.59
+        "xg_medio": 1.26,
+        "xga_medio": 1.86,
+        "xgd_medio": -0.6
       }
     },
     "Arminia Bielefeld": {
@@ -2284,7 +2284,7 @@
         },
         {
           "rodada": 13,
-          "data": "2026-11-29T12:30:00.000Z",
+          "data": "2026-11-29T12:30:00Z",
           "local": "Fora",
           "adversario": "Greuther Fürth",
           "gols_pro": 0,
@@ -2575,7 +2575,7 @@
         },
         {
           "rodada": 13,
-          "data": "2026-11-29T12:30:00.000Z",
+          "data": "2026-11-29T12:30:00Z",
           "local": "Casa",
           "adversario": "Energie Cottbus",
           "gols_pro": 2,
@@ -2866,31 +2866,31 @@
         },
         {
           "rodada": 13,
-          "data": "2026-11-29T12:30:00.000Z",
+          "data": "2026-11-29T12:30:00Z",
           "local": "Casa",
           "adversario": "Wolfsburg",
           "gols_pro": 1,
           "gols_contra": 1,
           "placar": "1 x 1",
-          "xg": 0.75,
+          "xg": 0.72,
           "xga": 0.82,
-          "xgd": -0.07,
+          "xgd": -0.1,
           "posse": 30,
           "chutes": 9,
           "chutes_no_gol": 4,
           "escanteios": 3,
           "desarmes": 20,
-          "xg_movel_5": 1.1,
+          "xg_movel_5": 1.09,
           "xga_movel_5": 1.23,
-          "xgd_movel_5": -0.13
+          "xgd_movel_5": -0.14
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -28.2,
-          "temporada": 1.53,
-          "ultimos_5": 1.1
+          "variacao": -28.5,
+          "temporada": 1.52,
+          "ultimos_5": 1.09
         },
         "defesa": {
           "status": "Melhorando",
@@ -2900,14 +2900,14 @@
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -346.7,
+          "variacao": -333.3,
           "temporada": -0.03,
-          "ultimos_5": -0.13
+          "ultimos_5": -0.14
         }
       },
       "resumo": {
         "jogos": 13,
-        "xg_medio": 1.53,
+        "xg_medio": 1.52,
         "xga_medio": 1.56,
         "xgd_medio": -0.03
       }
@@ -3157,15 +3157,15 @@
         },
         {
           "rodada": 13,
-          "data": "2026-11-29T12:30:00.000Z",
+          "data": "2026-11-29T12:30:00Z",
           "local": "Fora",
           "adversario": "Eintracht Braunschweig",
           "gols_pro": 1,
           "gols_contra": 1,
           "placar": "1 x 1",
           "xg": 0.82,
-          "xga": 0.75,
-          "xgd": 0.07,
+          "xga": 0.72,
+          "xgd": 0.1,
           "posse": 70,
           "chutes": 17,
           "chutes_no_gol": 5,
@@ -3173,7 +3173,7 @@
           "desarmes": 21,
           "xg_movel_5": 1.45,
           "xga_movel_5": 1.25,
-          "xgd_movel_5": 0.19
+          "xgd_movel_5": 0.2
         }
       ],
       "tendencia": {
@@ -3185,15 +3185,15 @@
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 19.3,
+          "variacao": 19.6,
           "temporada": 1.55,
           "ultimos_5": 1.25
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -59.5,
+          "variacao": -58.4,
           "temporada": 0.48,
-          "ultimos_5": 0.19
+          "ultimos_5": 0.2
         }
       },
       "resumo": {
@@ -3739,7 +3739,7 @@
         },
         {
           "rodada": 13,
-          "data": "2026-11-29T12:30:00.000Z",
+          "data": "2026-11-29T12:30:00Z",
           "local": "Fora",
           "adversario": "Magdeburg",
           "gols_pro": 1,
@@ -5194,7 +5194,7 @@
         },
         {
           "rodada": 13,
-          "data": "2026-11-29T12:30:00.000Z",
+          "data": "2026-11-29T12:30:00Z",
           "local": "Casa",
           "adversario": "Arminia Bielefeld",
           "gols_pro": 0,

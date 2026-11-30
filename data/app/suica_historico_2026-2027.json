@@ -1,6 +1,6 @@
 {
   "season": "2026/2027",
-  "updated_at": "2026-11-29T15:55:17.381Z",
+  "updated_at": "2026-11-30T19:40:41.280Z",
   "teams": {
     "Lausanne": {
       "team": "Lausanne",
@@ -1611,7 +1611,7 @@
         },
         {
           "rodada": 15,
-          "data": "2026-11-29T13:00:00.000Z",
+          "data": "2026-11-29T13:00:00Z",
           "local": "Casa",
           "adversario": "Lugano",
           "gols_pro": 2,
@@ -1942,50 +1942,50 @@
         },
         {
           "rodada": 15,
-          "data": "2026-11-29T15:30:00.000Z",
+          "data": "2026-11-29T15:30:00Z",
           "local": "Casa",
           "adversario": "St. Gallen",
-          "gols_pro": 0,
+          "gols_pro": 2,
           "gols_contra": 0,
-          "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.33,
-          "xga_movel_5": 1.71,
-          "xgd_movel_5": -0.38
+          "placar": "2 x 0",
+          "xg": 2.3,
+          "xga": 1.97,
+          "xgd": 0.33,
+          "posse": 58,
+          "chutes": 18,
+          "chutes_no_gol": 5,
+          "escanteios": 7,
+          "desarmes": 19,
+          "xg_movel_5": 1.79,
+          "xga_movel_5": 2.11,
+          "xgd_movel_5": -0.32
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Piorando",
-          "variacao": -8.2,
-          "temporada": 1.45,
-          "ultimos_5": 1.33
+          "status": "Melhorando",
+          "variacao": 11.8,
+          "temporada": 1.6,
+          "ultimos_5": 1.79
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 16.1,
-          "temporada": 2.04,
-          "ultimos_5": 1.71
+          "status": "Estável",
+          "variacao": 3,
+          "temporada": 2.17,
+          "ultimos_5": 2.11
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 35.4,
-          "temporada": -0.59,
-          "ultimos_5": -0.38
+          "variacao": 44.5,
+          "temporada": -0.57,
+          "ultimos_5": -0.32
         }
       },
       "resumo": {
         "jogos": 15,
-        "xg_medio": 1.45,
-        "xga_medio": 2.04,
-        "xgd_medio": -0.59
+        "xg_medio": 1.6,
+        "xga_medio": 2.17,
+        "xgd_medio": -0.57
       }
     },
     "Young Boys": {
@@ -2273,50 +2273,50 @@
         },
         {
           "rodada": 15,
-          "data": "2026-11-29T15:30:00.000Z",
+          "data": "2026-11-29T15:30:00Z",
           "local": "Fora",
           "adversario": "Sion",
-          "gols_pro": 0,
+          "gols_pro": 1,
           "gols_contra": 0,
-          "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.61,
-          "xga_movel_5": 1.43,
-          "xgd_movel_5": 0.18
+          "placar": "1 x 0",
+          "xg": 1.16,
+          "xga": 2.04,
+          "xgd": -0.88,
+          "posse": 43,
+          "chutes": 15,
+          "chutes_no_gol": 4,
+          "escanteios": 6,
+          "desarmes": 17,
+          "xg_movel_5": 1.85,
+          "xga_movel_5": 1.84,
+          "xgd_movel_5": 0.01
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -23.5,
-          "temporada": 2.11,
-          "ultimos_5": 1.61
+          "variacao": -15.6,
+          "temporada": 2.19,
+          "ultimos_5": 1.85
         },
         "defesa": {
-          "status": "Estável",
-          "variacao": 4.5,
-          "temporada": 1.5,
-          "ultimos_5": 1.43
+          "status": "Piorando",
+          "variacao": -12.5,
+          "temporada": 1.63,
+          "ultimos_5": 1.84
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -70,
-          "temporada": 0.61,
-          "ultimos_5": 0.18
+          "variacao": -98.6,
+          "temporada": 0.55,
+          "ultimos_5": 0.01
         }
       },
       "resumo": {
         "jogos": 15,
-        "xg_medio": 2.11,
-        "xga_medio": 1.5,
-        "xgd_medio": 0.61
+        "xg_medio": 2.19,
+        "xga_medio": 1.63,
+        "xgd_medio": 0.55
       }
     },
     "Sion": {
@@ -2604,50 +2604,50 @@
         },
         {
           "rodada": 15,
-          "data": "2026-11-29T15:30:00.000Z",
+          "data": "2026-11-29T15:30:00Z",
           "local": "Casa",
           "adversario": "Young Boys",
           "gols_pro": 0,
-          "gols_contra": 0,
-          "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 2.07,
-          "xga_movel_5": 1.35,
-          "xgd_movel_5": 0.72
+          "gols_contra": 1,
+          "placar": "0 x 1",
+          "xg": 2.04,
+          "xga": 1.16,
+          "xgd": 0.88,
+          "posse": 57,
+          "chutes": 23,
+          "chutes_no_gol": 4,
+          "escanteios": 4,
+          "desarmes": 10,
+          "xg_movel_5": 2.48,
+          "xga_movel_5": 1.58,
+          "xgd_movel_5": 0.9
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Piorando",
-          "variacao": -6,
-          "temporada": 2.2,
-          "ultimos_5": 2.07
+          "status": "Melhorando",
+          "variacao": 6,
+          "temporada": 2.34,
+          "ultimos_5": 2.48
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 8.6,
-          "temporada": 1.48,
-          "ultimos_5": 1.35
+          "status": "Estável",
+          "variacao": -1.8,
+          "temporada": 1.55,
+          "ultimos_5": 1.58
         },
         "equilibrio": {
-          "status": "Estável",
-          "variacao": -0.6,
-          "temporada": 0.72,
-          "ultimos_5": 0.72
+          "status": "Melhorando",
+          "variacao": 14.4,
+          "temporada": 0.78,
+          "ultimos_5": 0.9
         }
       },
       "resumo": {
         "jogos": 15,
-        "xg_medio": 2.2,
-        "xga_medio": 1.48,
-        "xgd_medio": 0.72
+        "xg_medio": 2.34,
+        "xga_medio": 1.55,
+        "xgd_medio": 0.78
       }
     },
     "Lugano": {
@@ -2935,7 +2935,7 @@
         },
         {
           "rodada": 15,
-          "data": "2026-11-29T13:00:00.000Z",
+          "data": "2026-11-29T13:00:00Z",
           "local": "Fora",
           "adversario": "Luzern",
           "gols_pro": 2,
@@ -3597,50 +3597,50 @@
         },
         {
           "rodada": 15,
-          "data": "2026-11-29T15:30:00.000Z",
+          "data": "2026-11-29T15:30:00Z",
           "local": "Fora",
           "adversario": "Thun",
           "gols_pro": 0,
-          "gols_contra": 0,
-          "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.62,
-          "xga_movel_5": 0.88,
-          "xgd_movel_5": 0.74
+          "gols_contra": 2,
+          "placar": "0 x 2",
+          "xg": 1.97,
+          "xga": 2.3,
+          "xgd": -0.33,
+          "posse": 42,
+          "chutes": 17,
+          "chutes_no_gol": 2,
+          "escanteios": 4,
+          "desarmes": 10,
+          "xg_movel_5": 2.01,
+          "xga_movel_5": 1.34,
+          "xgd_movel_5": 0.67
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Piorando",
-          "variacao": -15.8,
-          "temporada": 1.92,
-          "ultimos_5": 1.62
+          "status": "Estável",
+          "variacao": -1.9,
+          "temporada": 2.05,
+          "ultimos_5": 2.01
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 30.8,
-          "temporada": 1.27,
-          "ultimos_5": 0.88
+          "variacao": 5.9,
+          "temporada": 1.42,
+          "ultimos_5": 1.34
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 13.7,
-          "temporada": 0.65,
-          "ultimos_5": 0.74
+          "variacao": 7.1,
+          "temporada": 0.63,
+          "ultimos_5": 0.67
         }
       },
       "resumo": {
         "jogos": 15,
-        "xg_medio": 1.92,
-        "xga_medio": 1.27,
-        "xgd_medio": 0.65
+        "xg_medio": 2.05,
+        "xga_medio": 1.42,
+        "xgd_medio": 0.63
       }
     },
     "FC Zürich": {

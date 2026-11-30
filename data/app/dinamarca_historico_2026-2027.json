@@ -1,6 +1,6 @@
 {
   "season": "2026/2027",
-  "updated_at": "2026-11-29T15:53:06.247Z",
+  "updated_at": "2026-11-30T19:37:56.880Z",
   "teams": {
     "Viborg": {
       "team": "Viborg",
@@ -307,50 +307,50 @@
         },
         {
           "rodada": 16,
-          "data": "2026-11-29T13:00:00.000Z",
+          "data": "2026-11-29T13:00:00Z",
           "local": "Fora",
           "adversario": "Lyngby",
           "gols_pro": 4,
           "gols_contra": 2,
           "placar": "4 x 2",
-          "xg": 1.7,
-          "xga": 1.95,
-          "xgd": -0.25,
+          "xg": 1.47,
+          "xga": 1.84,
+          "xgd": -0.37,
           "posse": 30,
           "chutes": 18,
           "chutes_no_gol": 4,
           "escanteios": 4,
           "desarmes": 23,
-          "xg_movel_5": 1.81,
-          "xga_movel_5": 1.43,
-          "xgd_movel_5": 0.38
+          "xg_movel_5": 1.77,
+          "xga_movel_5": 1.41,
+          "xgd_movel_5": 0.36
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 6.9,
-          "temporada": 1.7,
-          "ultimos_5": 1.81
+          "variacao": 5.1,
+          "temporada": 1.68,
+          "ultimos_5": 1.77
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -16.4,
-          "temporada": 1.23,
-          "ultimos_5": 1.43
+          "variacao": -15.2,
+          "temporada": 1.22,
+          "ultimos_5": 1.41
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -18,
-          "temporada": 0.47,
-          "ultimos_5": 0.38
+          "variacao": -21.9,
+          "temporada": 0.46,
+          "ultimos_5": 0.36
         }
       },
       "resumo": {
         "jogos": 16,
-        "xg_medio": 1.7,
-        "xga_medio": 1.23,
-        "xgd_medio": 0.47
+        "xg_medio": 1.68,
+        "xga_medio": 1.22,
+        "xgd_medio": 0.46
       }
     },
     "OB": {
@@ -655,33 +655,53 @@
           "xg_movel_5": 1.31,
           "xga_movel_5": 1.89,
           "xgd_movel_5": -0.58
+        },
+        {
+          "rodada": 16,
+          "data": "2026-11-30T18:00:00.000Z",
+          "local": "Casa",
+          "adversario": "Nordsjælland",
+          "gols_pro": 2,
+          "gols_contra": 1,
+          "placar": "2 x 1",
+          "xg": 0,
+          "xga": 0,
+          "xgd": 0,
+          "posse": null,
+          "chutes": null,
+          "chutes_no_gol": null,
+          "escanteios": null,
+          "desarmes": null,
+          "xg_movel_5": 1.12,
+          "xga_movel_5": 1.37,
+          "xgd_movel_5": -0.25
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -7,
-          "temporada": 1.41,
-          "ultimos_5": 1.31
+          "variacao": -14.9,
+          "temporada": 1.32,
+          "ultimos_5": 1.12
         },
         "defesa": {
-          "status": "Piorando",
-          "variacao": -6.1,
-          "temporada": 1.78,
-          "ultimos_5": 1.89
+          "status": "Melhorando",
+          "variacao": 18,
+          "temporada": 1.67,
+          "ultimos_5": 1.37
         },
         "equilibrio": {
-          "status": "Piorando",
-          "variacao": -55.6,
-          "temporada": -0.37,
-          "ultimos_5": -0.58
+          "status": "Melhorando",
+          "variacao": 29.6,
+          "temporada": -0.35,
+          "ultimos_5": -0.25
         }
       },
       "resumo": {
-        "jogos": 15,
-        "xg_medio": 1.41,
-        "xga_medio": 1.78,
-        "xgd_medio": -0.37
+        "jogos": 16,
+        "xg_medio": 1.32,
+        "xga_medio": 1.67,
+        "xgd_medio": -0.35
       }
     },
     "AGF": {
@@ -986,33 +1006,53 @@
           "xg_movel_5": 1.78,
           "xga_movel_5": 1.51,
           "xgd_movel_5": 0.27
+        },
+        {
+          "rodada": 16,
+          "data": "2026-11-29T17:00:00Z",
+          "local": "Fora",
+          "adversario": "Silkeborg",
+          "gols_pro": 3,
+          "gols_contra": 0,
+          "placar": "3 x 0",
+          "xg": 1.94,
+          "xga": 0.68,
+          "xgd": 1.26,
+          "posse": 47,
+          "chutes": 13,
+          "chutes_no_gol": 6,
+          "escanteios": 7,
+          "desarmes": 20,
+          "xg_movel_5": 1.98,
+          "xga_movel_5": 1.26,
+          "xgd_movel_5": 0.72
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 7.9,
-          "temporada": 1.65,
-          "ultimos_5": 1.78
+          "variacao": 18.8,
+          "temporada": 1.67,
+          "ultimos_5": 1.98
         },
         "defesa": {
-          "status": "Estável",
-          "variacao": 1.6,
-          "temporada": 1.54,
-          "ultimos_5": 1.51
+          "status": "Melhorando",
+          "variacao": 14.9,
+          "temporada": 1.48,
+          "ultimos_5": 1.26
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 140.4,
-          "temporada": 0.11,
-          "ultimos_5": 0.27
+          "variacao": 292.3,
+          "temporada": 0.18,
+          "ultimos_5": 0.72
         }
       },
       "resumo": {
-        "jogos": 15,
-        "xg_medio": 1.65,
-        "xga_medio": 1.54,
-        "xgd_medio": 0.11
+        "jogos": 16,
+        "xg_medio": 1.67,
+        "xga_medio": 1.48,
+        "xgd_medio": 0.18
       }
     },
     "Brøndby IF": {
@@ -2022,50 +2062,50 @@
         },
         {
           "rodada": 16,
-          "data": "2026-11-29T15:00:00.000Z",
+          "data": "2026-11-29T15:00:00Z",
           "local": "Fora",
           "adversario": "FC København",
           "gols_pro": 0,
           "gols_contra": 0,
           "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.68,
-          "xga_movel_5": 1.23,
-          "xgd_movel_5": 0.45
+          "xg": 1.53,
+          "xga": 0.74,
+          "xgd": 0.79,
+          "posse": 54,
+          "chutes": 10,
+          "chutes_no_gol": 1,
+          "escanteios": 3,
+          "desarmes": 16,
+          "xg_movel_5": 1.99,
+          "xga_movel_5": 1.38,
+          "xgd_movel_5": 0.61
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 13.2,
-          "temporada": 1.49,
-          "ultimos_5": 1.68
+          "variacao": 25.7,
+          "temporada": 1.58,
+          "ultimos_5": 1.99
         },
         "defesa": {
-          "status": "Estável",
-          "variacao": -0.9,
-          "temporada": 1.22,
-          "ultimos_5": 1.23
+          "status": "Piorando",
+          "variacao": -8.9,
+          "temporada": 1.27,
+          "ultimos_5": 1.38
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 68.9,
-          "temporada": 0.27,
-          "ultimos_5": 0.45
+          "variacao": 92.4,
+          "temporada": 0.32,
+          "ultimos_5": 0.61
         }
       },
       "resumo": {
         "jogos": 16,
-        "xg_medio": 1.49,
-        "xga_medio": 1.22,
-        "xgd_medio": 0.27
+        "xg_medio": 1.58,
+        "xga_medio": 1.27,
+        "xgd_medio": 0.32
       }
     },
     "FC København": {
@@ -2373,50 +2413,50 @@
         },
         {
           "rodada": 16,
-          "data": "2026-11-29T15:00:00.000Z",
+          "data": "2026-11-29T15:00:00Z",
           "local": "Casa",
           "adversario": "FC Midtjylland",
           "gols_pro": 0,
           "gols_contra": 0,
           "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.08,
-          "xga_movel_5": 0.53,
-          "xgd_movel_5": 0.56
+          "xg": 0.74,
+          "xga": 1.53,
+          "xgd": -0.79,
+          "posse": 46,
+          "chutes": 12,
+          "chutes_no_gol": 8,
+          "escanteios": 4,
+          "desarmes": 25,
+          "xg_movel_5": 1.23,
+          "xga_movel_5": 0.83,
+          "xgd_movel_5": 0.4
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -26.4,
-          "temporada": 1.47,
-          "ultimos_5": 1.08
+          "variacao": -18.9,
+          "temporada": 1.52,
+          "ultimos_5": 1.23
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 45.9,
-          "temporada": 0.97,
-          "ultimos_5": 0.53
+          "variacao": 22.1,
+          "temporada": 1.07,
+          "ultimos_5": 0.83
         },
         "equilibrio": {
-          "status": "Melhorando",
-          "variacao": 11.3,
-          "temporada": 0.5,
-          "ultimos_5": 0.56
+          "status": "Piorando",
+          "variacao": -11.5,
+          "temporada": 0.45,
+          "ultimos_5": 0.4
         }
       },
       "resumo": {
         "jogos": 16,
-        "xg_medio": 1.47,
-        "xga_medio": 0.97,
-        "xgd_medio": 0.5
+        "xg_medio": 1.52,
+        "xga_medio": 1.07,
+        "xgd_medio": 0.45
       }
     },
     "Lyngby": {
@@ -2724,50 +2764,50 @@
         },
         {
           "rodada": 16,
-          "data": "2026-11-29T13:00:00.000Z",
+          "data": "2026-11-29T13:00:00Z",
           "local": "Casa",
           "adversario": "Viborg",
           "gols_pro": 2,
           "gols_contra": 4,
           "placar": "2 x 4",
-          "xg": 1.95,
-          "xga": 1.7,
-          "xgd": 0.25,
+          "xg": 1.84,
+          "xga": 1.47,
+          "xgd": 0.37,
           "posse": 70,
           "chutes": 21,
           "chutes_no_gol": 7,
           "escanteios": 10,
-          "desarmes": 11,
-          "xg_movel_5": 1.47,
-          "xga_movel_5": 1.89,
-          "xgd_movel_5": -0.43
+          "desarmes": 12,
+          "xg_movel_5": 1.44,
+          "xga_movel_5": 1.85,
+          "xgd_movel_5": -0.4
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -12.3,
+          "variacao": -13.3,
           "temporada": 1.67,
-          "ultimos_5": 1.47
+          "ultimos_5": 1.44
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -13.1,
-          "temporada": 1.67,
-          "ultimos_5": 1.89
+          "variacao": -11.3,
+          "temporada": 1.66,
+          "ultimos_5": 1.85
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -17020,
-          "temporada": 0,
-          "ultimos_5": -0.43
+          "variacao": -8180,
+          "temporada": 0.01,
+          "ultimos_5": -0.4
         }
       },
       "resumo": {
         "jogos": 16,
         "xg_medio": 1.67,
-        "xga_medio": 1.67,
-        "xgd_medio": 0
+        "xga_medio": 1.66,
+        "xgd_medio": 0.01
       }
     },
     "AC Horsens": {
@@ -3075,50 +3115,50 @@
         },
         {
           "rodada": 16,
-          "data": "2026-11-29T13:00:00.000Z",
+          "data": "2026-11-29T13:00:00Z",
           "local": "Fora",
           "adversario": "Randers FC",
           "gols_pro": 0,
           "gols_contra": 1,
           "placar": "0 x 1",
-          "xg": 0.58,
-          "xga": 2.5,
-          "xgd": -1.92,
+          "xg": 0.83,
+          "xga": 2.11,
+          "xgd": -1.28,
           "posse": 54,
           "chutes": 11,
           "chutes_no_gol": 2,
           "escanteios": 7,
-          "desarmes": 11,
-          "xg_movel_5": 1.71,
-          "xga_movel_5": 1.86,
-          "xgd_movel_5": -0.14
+          "desarmes": 10,
+          "xg_movel_5": 1.76,
+          "xga_movel_5": 1.78,
+          "xgd_movel_5": -0.01
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 22.2,
-          "temporada": 1.4,
-          "ultimos_5": 1.71
+          "variacao": 24.4,
+          "temporada": 1.42,
+          "ultimos_5": 1.76
         },
         "defesa": {
-          "status": "Piorando",
-          "variacao": -7.3,
-          "temporada": 1.73,
-          "ultimos_5": 1.86
+          "status": "Estável",
+          "variacao": -4.3,
+          "temporada": 1.71,
+          "ultimos_5": 1.78
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 56.6,
-          "temporada": -0.33,
-          "ultimos_5": -0.14
+          "variacao": 95.1,
+          "temporada": -0.29,
+          "ultimos_5": -0.01
         }
       },
       "resumo": {
         "jogos": 16,
-        "xg_medio": 1.4,
-        "xga_medio": 1.73,
-        "xgd_medio": -0.33
+        "xg_medio": 1.42,
+        "xga_medio": 1.71,
+        "xgd_medio": -0.29
       }
     },
     "Nordsjælland": {
@@ -3423,33 +3463,53 @@
           "xg_movel_5": 2.49,
           "xga_movel_5": 1.19,
           "xgd_movel_5": 1.3
+        },
+        {
+          "rodada": 16,
+          "data": "2026-11-30T18:00:00.000Z",
+          "local": "Fora",
+          "adversario": "OB",
+          "gols_pro": 1,
+          "gols_contra": 2,
+          "placar": "1 x 2",
+          "xg": 0,
+          "xga": 0,
+          "xgd": 0,
+          "posse": null,
+          "chutes": null,
+          "chutes_no_gol": null,
+          "escanteios": null,
+          "desarmes": null,
+          "xg_movel_5": 1.96,
+          "xga_movel_5": 0.75,
+          "xgd_movel_5": 1.22
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Estável",
-          "variacao": 4.5,
-          "temporada": 2.38,
-          "ultimos_5": 2.49
+          "status": "Piorando",
+          "variacao": -12,
+          "temporada": 2.23,
+          "ultimos_5": 1.96
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 7.6,
-          "temporada": 1.29,
-          "ultimos_5": 1.19
+          "variacao": 38.1,
+          "temporada": 1.21,
+          "ultimos_5": 0.75
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 18.6,
-          "temporada": 1.09,
-          "ultimos_5": 1.3
+          "variacao": 18.8,
+          "temporada": 1.03,
+          "ultimos_5": 1.22
         }
       },
       "resumo": {
-        "jogos": 15,
-        "xg_medio": 2.38,
-        "xga_medio": 1.29,
-        "xgd_medio": 1.09
+        "jogos": 16,
+        "xg_medio": 2.23,
+        "xga_medio": 1.21,
+        "xgd_medio": 1.03
       }
     },
     "Randers FC": {
@@ -3757,50 +3817,50 @@
         },
         {
           "rodada": 16,
-          "data": "2026-11-29T13:00:00.000Z",
+          "data": "2026-11-29T13:00:00Z",
           "local": "Casa",
           "adversario": "AC Horsens",
           "gols_pro": 1,
           "gols_contra": 0,
           "placar": "1 x 0",
-          "xg": 2.5,
-          "xga": 0.58,
-          "xgd": 1.92,
+          "xg": 2.11,
+          "xga": 0.83,
+          "xgd": 1.28,
           "posse": 46,
           "chutes": 15,
           "chutes_no_gol": 3,
           "escanteios": 6,
-          "desarmes": 12,
-          "xg_movel_5": 1.54,
-          "xga_movel_5": 2.44,
-          "xgd_movel_5": -0.91
+          "desarmes": 10,
+          "xg_movel_5": 1.46,
+          "xga_movel_5": 2.49,
+          "xgd_movel_5": -1.03
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 21.9,
-          "temporada": 1.26,
-          "ultimos_5": 1.54
+          "variacao": 18,
+          "temporada": 1.24,
+          "ultimos_5": 1.46
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -31.5,
-          "temporada": 1.86,
-          "ultimos_5": 2.44
+          "variacao": -33.1,
+          "temporada": 1.87,
+          "ultimos_5": 2.49
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -51.8,
-          "temporada": -0.6,
-          "ultimos_5": -0.91
+          "variacao": -62.4,
+          "temporada": -0.64,
+          "ultimos_5": -1.03
         }
       },
       "resumo": {
         "jogos": 16,
-        "xg_medio": 1.26,
-        "xga_medio": 1.86,
-        "xgd_medio": -0.6
+        "xg_medio": 1.24,
+        "xga_medio": 1.87,
+        "xgd_medio": -0.64
       }
     },
     "Silkeborg": {
@@ -4105,33 +4165,53 @@
           "xg_movel_5": 0.59,
           "xga_movel_5": 1.57,
           "xgd_movel_5": -0.98
+        },
+        {
+          "rodada": 16,
+          "data": "2026-11-29T17:00:00Z",
+          "local": "Casa",
+          "adversario": "AGF",
+          "gols_pro": 0,
+          "gols_contra": 3,
+          "placar": "0 x 3",
+          "xg": 0.68,
+          "xga": 1.94,
+          "xgd": -1.26,
+          "posse": 53,
+          "chutes": 14,
+          "chutes_no_gol": 4,
+          "escanteios": 3,
+          "desarmes": 11,
+          "xg_movel_5": 0.63,
+          "xga_movel_5": 1.57,
+          "xgd_movel_5": -0.94
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -43.4,
-          "temporada": 1.05,
-          "ultimos_5": 0.59
+          "variacao": -38.4,
+          "temporada": 1.02,
+          "ultimos_5": 0.63
         },
         "defesa": {
           "status": "Estável",
-          "variacao": 3.6,
-          "temporada": 1.63,
+          "variacao": 5,
+          "temporada": 1.65,
           "ultimos_5": 1.57
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -67.4,
-          "temporada": -0.59,
-          "ultimos_5": -0.98
+          "variacao": -49.2,
+          "temporada": -0.63,
+          "ultimos_5": -0.94
         }
       },
       "resumo": {
-        "jogos": 15,
-        "xg_medio": 1.05,
-        "xga_medio": 1.63,
-        "xgd_medio": -0.59
+        "jogos": 16,
+        "xg_medio": 1.02,
+        "xga_medio": 1.65,
+        "xgd_medio": -0.63
       }
     }
   }

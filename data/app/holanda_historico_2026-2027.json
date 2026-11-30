@@ -1,6 +1,6 @@
 {
   "season": "2026/2027",
-  "updated_at": "2026-11-29T15:49:46.631Z",
+  "updated_at": "2026-11-30T19:33:42.247Z",
   "teams": {
     "Cambuur": {
       "team": "Cambuur",
@@ -584,37 +584,37 @@
           "gols_pro": 1,
           "gols_contra": 0,
           "placar": "1 x 0",
-          "xg": 2.33,
-          "xga": 0.64,
-          "xgd": 1.69,
+          "xg": 2.34,
+          "xga": 0.57,
+          "xgd": 1.77,
           "posse": 53,
           "chutes": 19,
           "chutes_no_gol": 4,
           "escanteios": 12,
-          "desarmes": 8,
+          "desarmes": 7,
           "xg_movel_5": 1.16,
-          "xga_movel_5": 1.89,
-          "xgd_movel_5": -0.73
+          "xga_movel_5": 1.88,
+          "xgd_movel_5": -0.71
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -9,
+          "variacao": -8.9,
           "temporada": 1.28,
           "ultimos_5": 1.16
         },
         "defesa": {
           "status": "Estável",
-          "variacao": -2.8,
+          "variacao": -2.3,
           "temporada": 1.84,
-          "ultimos_5": 1.89
+          "ultimos_5": 1.88
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -29.7,
+          "variacao": -28.2,
           "temporada": -0.56,
-          "ultimos_5": -0.73
+          "ultimos_5": -0.71
         }
       },
       "resumo": {
@@ -886,33 +886,53 @@
           "xg_movel_5": 1.92,
           "xga_movel_5": 1.62,
           "xgd_movel_5": 0.3
+        },
+        {
+          "rodada": 14,
+          "data": "2026-11-29T19:00:00Z",
+          "local": "Casa",
+          "adversario": "FC Twente",
+          "gols_pro": 0,
+          "gols_contra": 1,
+          "placar": "0 x 1",
+          "xg": 1.72,
+          "xga": 1.23,
+          "xgd": 0.49,
+          "posse": 59,
+          "chutes": 14,
+          "chutes_no_gol": 3,
+          "escanteios": 4,
+          "desarmes": 15,
+          "xg_movel_5": 1.69,
+          "xga_movel_5": 1.78,
+          "xgd_movel_5": -0.09
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Melhorando",
-          "variacao": 9.5,
-          "temporada": 1.76,
-          "ultimos_5": 1.92
+          "status": "Estável",
+          "variacao": -3.4,
+          "temporada": 1.75,
+          "ultimos_5": 1.69
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 14.9,
-          "temporada": 1.91,
-          "ultimos_5": 1.62
+          "status": "Estável",
+          "variacao": 4.2,
+          "temporada": 1.86,
+          "ultimos_5": 1.78
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 303.4,
-          "temporada": -0.15,
-          "ultimos_5": 0.3
+          "variacao": 16.4,
+          "temporada": -0.1,
+          "ultimos_5": -0.09
         }
       },
       "resumo": {
-        "jogos": 13,
-        "xg_medio": 1.76,
-        "xga_medio": 1.91,
-        "xgd_medio": -0.15
+        "jogos": 14,
+        "xg_medio": 1.75,
+        "xga_medio": 1.86,
+        "xgd_medio": -0.1
       }
     },
     "Telstar": {
@@ -1186,44 +1206,44 @@
           "gols_pro": 0,
           "gols_contra": 1,
           "placar": "0 x 1",
-          "xg": 0.64,
-          "xga": 2.33,
-          "xgd": -1.69,
+          "xg": 0.57,
+          "xga": 2.34,
+          "xgd": -1.77,
           "posse": 47,
           "chutes": 7,
           "chutes_no_gol": 2,
           "escanteios": 4,
-          "desarmes": 15,
-          "xg_movel_5": 1.47,
+          "desarmes": 16,
+          "xg_movel_5": 1.46,
           "xga_movel_5": 1.54,
-          "xgd_movel_5": -0.07
+          "xgd_movel_5": -0.08
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 9.4,
+          "variacao": 8.7,
           "temporada": 1.34,
-          "ultimos_5": 1.47
+          "ultimos_5": 1.46
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 22.8,
+          "variacao": 22.7,
           "temporada": 1.99,
           "ultimos_5": 1.54
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 89.8,
-          "temporada": -0.64,
-          "ultimos_5": -0.07
+          "variacao": 87.4,
+          "temporada": -0.65,
+          "ultimos_5": -0.08
         }
       },
       "resumo": {
         "jogos": 14,
         "xg_medio": 1.34,
         "xga_medio": 1.99,
-        "xgd_medio": -0.64
+        "xgd_medio": -0.65
       }
     },
     "Go Ahead Eagles": {
@@ -2424,50 +2444,50 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T13:30:00.000Z",
+          "data": "2026-11-29T13:30:00Z",
           "local": "Casa",
           "adversario": "SC Heerenveen",
           "gols_pro": 1,
           "gols_contra": 2,
           "placar": "1 x 2",
-          "xg": 1.52,
-          "xga": 2.41,
-          "xgd": -0.89,
+          "xg": 1.49,
+          "xga": 2.14,
+          "xgd": -0.65,
           "posse": 26,
           "chutes": 15,
           "chutes_no_gol": 3,
           "escanteios": 5,
-          "desarmes": 13,
-          "xg_movel_5": 1.23,
-          "xga_movel_5": 1.72,
-          "xgd_movel_5": -0.49
+          "desarmes": 11,
+          "xg_movel_5": 1.22,
+          "xga_movel_5": 1.66,
+          "xgd_movel_5": -0.44
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 19.3,
+          "variacao": 19,
           "temporada": 1.03,
-          "ultimos_5": 1.23
+          "ultimos_5": 1.22
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 20.7,
-          "temporada": 2.17,
-          "ultimos_5": 1.72
+          "variacao": 22.5,
+          "temporada": 2.15,
+          "ultimos_5": 1.66
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 57,
-          "temporada": -1.14,
-          "ultimos_5": -0.49
+          "variacao": 60.7,
+          "temporada": -1.12,
+          "ultimos_5": -0.44
         }
       },
       "resumo": {
         "jogos": 14,
         "xg_medio": 1.03,
-        "xga_medio": 2.17,
-        "xgd_medio": -1.14
+        "xga_medio": 2.15,
+        "xgd_medio": -1.12
       }
     },
     "AZ Alkmaar": {
@@ -2735,50 +2755,50 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T15:45:00.000Z",
+          "data": "2026-11-29T15:45:00Z",
           "local": "Fora",
           "adversario": "PEC Zwolle",
-          "gols_pro": 0,
-          "gols_contra": 0,
-          "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 1.83,
-          "xga_movel_5": 1.14,
-          "xgd_movel_5": 0.69
+          "gols_pro": 1,
+          "gols_contra": 1,
+          "placar": "1 x 1",
+          "xg": 1.42,
+          "xga": 1.06,
+          "xgd": 0.36,
+          "posse": 64,
+          "chutes": 23,
+          "chutes_no_gol": 5,
+          "escanteios": 11,
+          "desarmes": 25,
+          "xg_movel_5": 2.11,
+          "xga_movel_5": 1.35,
+          "xgd_movel_5": 0.77
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -14.7,
-          "temporada": 2.14,
-          "ultimos_5": 1.83
+          "variacao": -5.9,
+          "temporada": 2.25,
+          "ultimos_5": 2.11
         },
         "defesa": {
-          "status": "Estável",
-          "variacao": 2.2,
-          "temporada": 1.16,
-          "ultimos_5": 1.14
+          "status": "Piorando",
+          "variacao": -8.9,
+          "temporada": 1.24,
+          "ultimos_5": 1.35
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -29.3,
-          "temporada": 0.98,
-          "ultimos_5": 0.69
+          "variacao": -24,
+          "temporada": 1.01,
+          "ultimos_5": 0.77
         }
       },
       "resumo": {
         "jogos": 14,
-        "xg_medio": 2.14,
-        "xga_medio": 1.16,
-        "xgd_medio": 0.98
+        "xg_medio": 2.25,
+        "xga_medio": 1.24,
+        "xgd_medio": 1.01
       }
     },
     "ADO Den Haag": {
@@ -3046,7 +3066,7 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T11:15:00.000Z",
+          "data": "2026-11-29T11:15:00Z",
           "local": "Casa",
           "adversario": "FC Utrecht",
           "gols_pro": 3,
@@ -3668,31 +3688,31 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T13:30:00.000Z",
+          "data": "2026-11-29T13:30:00Z",
           "local": "Casa",
           "adversario": "Ajax",
           "gols_pro": 1,
           "gols_contra": 1,
           "placar": "1 x 1",
-          "xg": 1.78,
+          "xg": 2.05,
           "xga": 0.57,
-          "xgd": 1.21,
+          "xgd": 1.48,
           "posse": 59,
           "chutes": 16,
           "chutes_no_gol": 4,
           "escanteios": 8,
           "desarmes": 14,
-          "xg_movel_5": 1.69,
+          "xg_movel_5": 1.74,
           "xga_movel_5": 1.41,
-          "xgd_movel_5": 0.28
+          "xgd_movel_5": 0.33
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Piorando",
-          "variacao": -30.7,
-          "temporada": 2.44,
-          "ultimos_5": 1.69
+          "variacao": -29,
+          "temporada": 2.46,
+          "ultimos_5": 1.74
         },
         "defesa": {
           "status": "Piorando",
@@ -3702,16 +3722,16 @@
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -79.8,
-          "temporada": 1.37,
-          "ultimos_5": 0.28
+          "variacao": -76.2,
+          "temporada": 1.38,
+          "ultimos_5": 0.33
         }
       },
       "resumo": {
         "jogos": 14,
-        "xg_medio": 2.44,
+        "xg_medio": 2.46,
         "xga_medio": 1.07,
-        "xgd_medio": 1.37
+        "xgd_medio": 1.38
       }
     },
     "FC Groningen": {
@@ -4290,7 +4310,7 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T11:15:00.000Z",
+          "data": "2026-11-29T11:15:00Z",
           "local": "Fora",
           "adversario": "ADO Den Haag",
           "gols_pro": 4,
@@ -4601,50 +4621,50 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T15:45:00.000Z",
+          "data": "2026-11-29T15:45:00Z",
           "local": "Casa",
           "adversario": "AZ Alkmaar",
-          "gols_pro": 0,
-          "gols_contra": 0,
-          "placar": "0 x 0",
-          "xg": 0,
-          "xga": 0,
-          "xgd": 0,
-          "posse": null,
-          "chutes": null,
-          "chutes_no_gol": null,
-          "escanteios": null,
-          "desarmes": null,
-          "xg_movel_5": 0.96,
-          "xga_movel_5": 1.03,
-          "xgd_movel_5": -0.07
+          "gols_pro": 1,
+          "gols_contra": 1,
+          "placar": "1 x 1",
+          "xg": 1.06,
+          "xga": 1.42,
+          "xgd": -0.36,
+          "posse": 36,
+          "chutes": 10,
+          "chutes_no_gol": 3,
+          "escanteios": 2,
+          "desarmes": 17,
+          "xg_movel_5": 1.17,
+          "xga_movel_5": 1.31,
+          "xgd_movel_5": -0.14
         }
       ],
       "tendencia": {
         "ataque": {
-          "status": "Piorando",
-          "variacao": -8.6,
-          "temporada": 1.05,
-          "ultimos_5": 0.96
+          "status": "Estável",
+          "variacao": 4.1,
+          "temporada": 1.12,
+          "ultimos_5": 1.17
         },
         "defesa": {
           "status": "Melhorando",
-          "variacao": 39.2,
-          "temporada": 1.69,
-          "ultimos_5": 1.03
+          "variacao": 26.8,
+          "temporada": 1.79,
+          "ultimos_5": 1.31
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 89.4,
-          "temporada": -0.64,
-          "ultimos_5": -0.07
+          "variacao": 78.9,
+          "temporada": -0.66,
+          "ultimos_5": -0.14
         }
       },
       "resumo": {
         "jogos": 14,
-        "xg_medio": 1.05,
-        "xga_medio": 1.69,
-        "xgd_medio": -0.64
+        "xg_medio": 1.12,
+        "xga_medio": 1.79,
+        "xgd_medio": -0.66
       }
     },
     "Ajax": {
@@ -4912,23 +4932,23 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T13:30:00.000Z",
+          "data": "2026-11-29T13:30:00Z",
           "local": "Fora",
           "adversario": "Feyenoord",
           "gols_pro": 1,
           "gols_contra": 1,
           "placar": "1 x 1",
           "xg": 0.57,
-          "xga": 1.78,
-          "xgd": -1.21,
+          "xga": 2.05,
+          "xgd": -1.48,
           "posse": 41,
           "chutes": 10,
           "chutes_no_gol": 5,
           "escanteios": 2,
-          "desarmes": 19,
+          "desarmes": 20,
           "xg_movel_5": 1.02,
-          "xga_movel_5": 1.72,
-          "xgd_movel_5": -0.7
+          "xga_movel_5": 1.77,
+          "xgd_movel_5": -0.75
         }
       ],
       "tendencia": {
@@ -4940,22 +4960,22 @@
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -14.8,
-          "temporada": 1.5,
-          "ultimos_5": 1.72
+          "variacao": -16.9,
+          "temporada": 1.52,
+          "ultimos_5": 1.77
         },
         "equilibrio": {
           "status": "Piorando",
-          "variacao": -222.8,
-          "temporada": 0.57,
-          "ultimos_5": -0.7
+          "variacao": -236.9,
+          "temporada": 0.55,
+          "ultimos_5": -0.75
         }
       },
       "resumo": {
         "jogos": 14,
         "xg_medio": 2.07,
-        "xga_medio": 1.5,
-        "xgd_medio": 0.57
+        "xga_medio": 1.52,
+        "xgd_medio": 0.55
       }
     },
     "SC Heerenveen": {
@@ -5223,50 +5243,50 @@
         },
         {
           "rodada": 14,
-          "data": "2026-11-29T13:30:00.000Z",
+          "data": "2026-11-29T13:30:00Z",
           "local": "Fora",
           "adversario": "Fortuna Sittard",
           "gols_pro": 2,
           "gols_contra": 1,
           "placar": "2 x 1",
-          "xg": 2.41,
-          "xga": 1.52,
-          "xgd": 0.89,
+          "xg": 2.14,
+          "xga": 1.49,
+          "xgd": 0.65,
           "posse": 74,
           "chutes": 22,
           "chutes_no_gol": 6,
           "escanteios": 7,
-          "desarmes": 3,
-          "xg_movel_5": 2,
-          "xga_movel_5": 1.74,
-          "xgd_movel_5": 0.26
+          "desarmes": 4,
+          "xg_movel_5": 1.94,
+          "xga_movel_5": 1.73,
+          "xgd_movel_5": 0.21
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 18.6,
-          "temporada": 1.68,
-          "ultimos_5": 2
+          "variacao": 16.7,
+          "temporada": 1.66,
+          "ultimos_5": 1.94
         },
         "defesa": {
           "status": "Piorando",
-          "variacao": -13,
-          "temporada": 1.54,
-          "ultimos_5": 1.74
+          "variacao": -12.8,
+          "temporada": 1.53,
+          "ultimos_5": 1.73
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 77.6,
-          "temporada": 0.15,
-          "ultimos_5": 0.26
+          "variacao": 64,
+          "temporada": 0.13,
+          "ultimos_5": 0.21
         }
       },
       "resumo": {
         "jogos": 14,
-        "xg_medio": 1.68,
-        "xga_medio": 1.54,
-        "xgd_medio": 0.15
+        "xg_medio": 1.66,
+        "xga_medio": 1.53,
+        "xgd_medio": 0.13
       }
     },
     "FC Twente": {
@@ -5531,33 +5551,53 @@
           "xg_movel_5": 3.15,
           "xga_movel_5": 0.7,
           "xgd_movel_5": 2.45
+        },
+        {
+          "rodada": 14,
+          "data": "2026-11-29T19:00:00Z",
+          "local": "Fora",
+          "adversario": "NEC Nijmegen",
+          "gols_pro": 1,
+          "gols_contra": 0,
+          "placar": "1 x 0",
+          "xg": 1.23,
+          "xga": 1.72,
+          "xgd": -0.49,
+          "posse": 41,
+          "chutes": 12,
+          "chutes_no_gol": 4,
+          "escanteios": 4,
+          "desarmes": 22,
+          "xg_movel_5": 3.1,
+          "xga_movel_5": 0.81,
+          "xgd_movel_5": 2.29
         }
       ],
       "tendencia": {
         "ataque": {
           "status": "Melhorando",
-          "variacao": 25.5,
-          "temporada": 2.51,
-          "ultimos_5": 3.15
+          "variacao": 28,
+          "temporada": 2.42,
+          "ultimos_5": 3.1
         },
         "defesa": {
-          "status": "Melhorando",
-          "variacao": 6.4,
-          "temporada": 0.75,
-          "ultimos_5": 0.7
+          "status": "Estável",
+          "variacao": 0.9,
+          "temporada": 0.82,
+          "ultimos_5": 0.81
         },
         "equilibrio": {
           "status": "Melhorando",
-          "variacao": 39,
-          "temporada": 1.76,
-          "ultimos_5": 2.45
+          "variacao": 42.7,
+          "temporada": 1.6,
+          "ultimos_5": 2.29
         }
       },
       "resumo": {
-        "jogos": 13,
-        "xg_medio": 2.51,
-        "xga_medio": 0.75,
-        "xgd_medio": 1.76
+        "jogos": 14,
+        "xg_medio": 2.42,
+        "xga_medio": 0.82,
+        "xgd_medio": 1.6
       }
     }
   }
